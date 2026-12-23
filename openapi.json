@@ -1,0 +1,38 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "Lab Echo API",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://lab-docs.evilgranther.tech"
+    }
+  ],
+  "paths": {
+    "/echo": {
+      "get": {
+        "summary": "Echo test",
+        "operationId": "echoTest",
+        "tags": [
+          "lab"
+        ],
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "ok"
+          }
+        }
+      }
+    }
+  }
+}
